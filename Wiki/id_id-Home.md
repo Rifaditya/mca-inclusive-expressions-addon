@@ -35,4 +35,4 @@ Selamat datang di dokumentasi teknis dan panduan resmi **MCA Inclusive Expressio
 
 ---
 
-*Author: **Dasik (Rifaditya)** | License: **GNU General Public License v3.0 (GPLv3)***
+*Author: **Dasik (Rifaditya)** | License: **Dasik Source-on-Request License (DSRL v1.0)***
