@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.mcainclusive.mixin;
 
 import net.conczin.mca.client.model.PlayerArmorExtendedModel;
