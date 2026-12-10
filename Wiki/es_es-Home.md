@@ -35,4 +35,4 @@ Bienvenido a la documentación oficial y guía de juego de **MCA Inclusive Expre
 
 ---
 
-*Author: **Dasik (Rifaditya)** | License: **GNU General Public License v3.0 (GPLv3)***
+*Author: **Dasik (Rifaditya)** | License: **Dasik Source-on-Request License (DSRL v1.0)***
