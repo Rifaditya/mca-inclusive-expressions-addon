@@ -11,7 +11,7 @@
         "homepage": "https://curseforge.com/",
         "sources": "https://github.com/Rifaditya/mca-inclusive-expressions-addon"
     },
-    "license": "GPL-3.0-or-later",
+    "license": "DSRL-1.0",
     "icon": "assets/mca_inclusive_expressions_addon/icon.png",
     "environment": "*",
     "entrypoints": {

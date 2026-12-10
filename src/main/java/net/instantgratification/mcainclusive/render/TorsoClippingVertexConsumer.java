@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.mcainclusive.render;
 
 import com.mojang.blaze3d.vertex.VertexConsumer;

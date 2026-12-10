@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://fabricmc.net/"><img src="https://img.shields.io/badge/Loader-Fabric-dbb084?style=for-the-badge" alt="Fabric"></a>
   <a href="https://www.minecraft.net/"><img src="https://img.shields.io/badge/Minecraft-26.2%2B-5b8731?style=for-the-badge" alt="Minecraft 26.2+"></a>
-  <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge" alt="GPLv3"></a>
+  <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL_v1.0-green?style=for-the-badge" alt="License DSRL v1.0"></a>
 </p>
 
 ---
@@ -51,4 +51,4 @@ The compiled JAR artifact will be located in `build/libs/mca-inclusive-expressio
 | **Lead Developer** | **Dasik (Rifaditya)** |
 | **Target Mod Platform** | **MCA Reborn Team (Conczin)** |
 
-Licensed under the **GNU General Public License v3.0 (GPLv3)**.
+Licensed under the [**DSRL v1.0**](https://rifaditya.github.io/DSRL/license.html).
